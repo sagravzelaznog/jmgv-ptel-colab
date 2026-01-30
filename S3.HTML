@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3. Práctica 01 U2: Variables y Tipos de Datos</title>
+    <style>
+       /* Prevención de selección y copiado */
+       body {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+            -webkit-touch-callout: none;
+            -webkit-user-drag: none;
+            -khtml-user-drag: none;
+            -moz-user-drag: none;
+            -ms-user-drag: none;
+            user-drag: none;
+        }
+        
+        /* Mensaje al intentar copiar */
+        body::selection {
+            background: transparent;
+        }
+        
+        /* Prevención de captura de pantalla (soporte limitado) */
+        @media print {
+            body { display: none !important; }
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; padding: 20px; }
+        header { background-color: #0c82f0; color: white; padding: 15px; border-radius: 5px; text-align: center; }
+        .instructions { border: 2px solid #0c82f0; padding: 15px; border-radius: 5px; margin-bottom: 20px; }
+        .code-markdown { background-color: #f0f8ff; border-left: 5px solid #0c82f0; padding: 10px; margin: 10px 0; font-family: monospace; white-space: pre-wrap; }
+        h2 { border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>3. Práctica 01 U2: Variables y Tipos de Datos</h1>
+    <p>Fundamentos de la asignación y tipos de datos en Python.</p>
+</header>
+
+<div class="instructions">
+    <h2>Instrucciones para la Actividad</h2>
+    <p><strong>Paso 1: Celda de Código</strong> | Añade una celda de <strong>Código</strong>.</p>
+    <p><strong>Paso 2: Copiar y Ejecutar</strong> | Copia el código Python en la celda y ejecútalo (`Shift + Enter`).</p>
+    <p><strong>Paso 3: Modificación</strong> | Intenta cambiar los valores de las variables y vuelve a ejecutar para ver los nuevos resultados.</p>
+</div>
+
+<section>
+    <h2>Definición de Variables</h2>
+    <p>En esta práctica, se definen variables de diferentes tipos de datos: texto (`str`), números enteros (`int`), números decimales (`float`) y booleanos (`bool`).</p>
+    <pre class="code">
+# practica01 u2: Variables y Tipos de Datos
+
+# Variable de tipo entero (int)
+edad = 30
+
+# Variable de tipo flotante (float)
+precio = 19.99
+
+# Variable de tipo cadena de texto (str)
+nombre = "Ana García"
+
+# Variable de tipo booleano (bool)
+es_estudiante = True
+
+# Imprimir los valores y sus tipos
+print(f"Nombre: {nombre}, Tipo: {type(nombre)}")
+print(f"Edad: {edad}, Tipo: {type(edad)}")
+print(f"Precio: {precio}, Tipo: {type(precio)}")
+print(f"¿Es estudiante?: {es_estudiante}, Tipo: {type(es_estudiante)}")
+    </pre>
+</section>
+
+</body>
+<footer>
+    <div style="text-align: center; margin-top: 20px; padding: 10px; border-top: 1px solid #ccc;">
+        <a href="S2.HTML" style="margin: 0 15px;">&larr; Anterior</a>
+        <a href="index.html" style="margin: 0 15px;">Volver al Índice</a>
+        <a href="S4.HTML" style="margin: 0 15px;">Siguiente &rarr;</a>
+    </div>
+	<p style="text-align: center; font-size: 0.8em; color: #666;">© 2025 JMGVPTEL TUTORIAL GOOGLE COLAB. Todos los derechos reservados.</p>
+</footer>
+</html>
